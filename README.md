@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./profile-header.svg" alt="Anthony — cybersecurity portfolio" width="100%">
+  <img src="./profile-header.svg" alt="Barry — cybersecurity portfolio" width="100%">
 </div>
 
 <h2 align="center">From hard hats to cybersecurity</h2>
@@ -17,7 +17,7 @@
 
 ## 👋 About me
 
-I’m Anthony. Before moving toward cybersecurity, I spent more than seven years in construction and worked my way from laborer to site manager. I bring that experience with planning, troubleshooting, safety, and follow-through into my technical work.
+I’m Barry. Before moving toward cybersecurity, I spent more than seven years in construction and worked my way from laborer to site manager. I bring that experience with planning, troubleshooting, safety, and follow-through into my technical work.
 
 I’m rebuilding my skills through small hands-on projects and documenting what I learn. **Penetration testing interests me most right now.** I’m practicing in authorized labs, while also learning how defenders detect and respond to security issues. My long-term goal is to grow across both offensive and defensive security.
 
